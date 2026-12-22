@@ -8,7 +8,7 @@
   <Support>https://forums.unraid.net/topic/112590-support-cedev-photonix/</Support>
   <Network>bridge</Network>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
-  <Icon>https://photonix.org/docs/img/favicon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/rufuswilson/unraid-templates/master/images/rw-photonix-icon.png</Icon>
   <Category>MediaApp:Photos MediaServer:Photos Status:Stable</Category>
   <Requires>**PostgreSQL** database *and* **redis** cache</Requires>
 
